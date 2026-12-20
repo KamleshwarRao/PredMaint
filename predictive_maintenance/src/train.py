@@ -57,16 +57,27 @@ def train_and_evaluate():
         grid = GridSearchCV(estimator, param_grid, cv=5, scoring="f1", n_jobs=-1)
         grid.fit(X_train, y_train)
 
+        # Exhaustively extract and log all configurations explored
+        cv_results = grid.cv_results_
+        runs_logged = []
+        for idx in range(len(cv_results["params"])):
+            runs_logged.append({
+                "parameters": cv_results["params"][idx],
+                "mean_test_f1_score": round(float(cv_results["mean_test_score"][idx]), 4),
+                "std_test_f1_score": round(float(cv_results["std_test_score"][idx]), 4)
+            })
+
         preds = grid.best_estimator_.predict(X_test)
         metrics = {
             "best_params": grid.best_params_,
+            "all_explored_runs": runs_logged,
             "accuracy": round(accuracy_score(y_test, preds), 4),
             "precision": round(precision_score(y_test, preds), 4),
             "recall": round(recall_score(y_test, preds), 4),
             "f1_score": round(f1_score(y_test, preds), 4)
         }
         experiment_logs[name] = metrics
-        print(f"{name} -> F1: {metrics['f1_score']} | Recall: {metrics['recall']}")
+        print(f"{name} -> Best F1: {metrics['f1_score']} | Recall: {metrics['recall']}")
 
         if metrics["f1_score"] > best_score:
             best_score = metrics["f1_score"]
