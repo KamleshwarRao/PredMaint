@@ -4,6 +4,104 @@
             "max_depth": 5,
             "min_samples_split": 2
         },
+        "all_explored_runs": [
+            {
+                "parameters": {
+                    "max_depth": 3,
+                    "min_samples_split": 2
+                },
+                "mean_test_f1_score": 0.7503,
+                "std_test_f1_score": 0.0183
+            },
+            {
+                "parameters": {
+                    "max_depth": 3,
+                    "min_samples_split": 5
+                },
+                "mean_test_f1_score": 0.7503,
+                "std_test_f1_score": 0.0183
+            },
+            {
+                "parameters": {
+                    "max_depth": 3,
+                    "min_samples_split": 10
+                },
+                "mean_test_f1_score": 0.7503,
+                "std_test_f1_score": 0.0183
+            },
+            {
+                "parameters": {
+                    "max_depth": 5,
+                    "min_samples_split": 2
+                },
+                "mean_test_f1_score": 0.7559,
+                "std_test_f1_score": 0.0073
+            },
+            {
+                "parameters": {
+                    "max_depth": 5,
+                    "min_samples_split": 5
+                },
+                "mean_test_f1_score": 0.7559,
+                "std_test_f1_score": 0.0073
+            },
+            {
+                "parameters": {
+                    "max_depth": 5,
+                    "min_samples_split": 10
+                },
+                "mean_test_f1_score": 0.7559,
+                "std_test_f1_score": 0.0073
+            },
+            {
+                "parameters": {
+                    "max_depth": 10,
+                    "min_samples_split": 2
+                },
+                "mean_test_f1_score": 0.7309,
+                "std_test_f1_score": 0.0064
+            },
+            {
+                "parameters": {
+                    "max_depth": 10,
+                    "min_samples_split": 5
+                },
+                "mean_test_f1_score": 0.7307,
+                "std_test_f1_score": 0.0066
+            },
+            {
+                "parameters": {
+                    "max_depth": 10,
+                    "min_samples_split": 10
+                },
+                "mean_test_f1_score": 0.7295,
+                "std_test_f1_score": 0.007
+            },
+            {
+                "parameters": {
+                    "max_depth": null,
+                    "min_samples_split": 2
+                },
+                "mean_test_f1_score": 0.6704,
+                "std_test_f1_score": 0.0101
+            },
+            {
+                "parameters": {
+                    "max_depth": null,
+                    "min_samples_split": 5
+                },
+                "mean_test_f1_score": 0.6638,
+                "std_test_f1_score": 0.0065
+            },
+            {
+                "parameters": {
+                    "max_depth": null,
+                    "min_samples_split": 10
+                },
+                "mean_test_f1_score": 0.663,
+                "std_test_f1_score": 0.0088
+            }
+        ],
         "accuracy": 0.6598,
         "precision": 0.6895,
         "recall": 0.8376,
@@ -14,6 +112,40 @@
             "max_samples": 0.8,
             "n_estimators": 100
         },
+        "all_explored_runs": [
+            {
+                "parameters": {
+                    "max_samples": 0.8,
+                    "n_estimators": 50
+                },
+                "mean_test_f1_score": 0.7372,
+                "std_test_f1_score": 0.0077
+            },
+            {
+                "parameters": {
+                    "max_samples": 0.8,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7401,
+                "std_test_f1_score": 0.0089
+            },
+            {
+                "parameters": {
+                    "max_samples": 1.0,
+                    "n_estimators": 50
+                },
+                "mean_test_f1_score": 0.7354,
+                "std_test_f1_score": 0.0078
+            },
+            {
+                "parameters": {
+                    "max_samples": 1.0,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7385,
+                "std_test_f1_score": 0.0092
+            }
+        ],
         "accuracy": 0.6542,
         "precision": 0.698,
         "recall": 0.7958,
@@ -24,6 +156,56 @@
             "max_depth": 5,
             "n_estimators": 100
         },
+        "all_explored_runs": [
+            {
+                "parameters": {
+                    "max_depth": 5,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7723,
+                "std_test_f1_score": 0.0052
+            },
+            {
+                "parameters": {
+                    "max_depth": 5,
+                    "n_estimators": 200
+                },
+                "mean_test_f1_score": 0.772,
+                "std_test_f1_score": 0.0045
+            },
+            {
+                "parameters": {
+                    "max_depth": 10,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7618,
+                "std_test_f1_score": 0.0066
+            },
+            {
+                "parameters": {
+                    "max_depth": 10,
+                    "n_estimators": 200
+                },
+                "mean_test_f1_score": 0.7628,
+                "std_test_f1_score": 0.0077
+            },
+            {
+                "parameters": {
+                    "max_depth": null,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7444,
+                "std_test_f1_score": 0.0073
+            },
+            {
+                "parameters": {
+                    "max_depth": null,
+                    "n_estimators": 200
+                },
+                "mean_test_f1_score": 0.7493,
+                "std_test_f1_score": 0.0083
+            }
+        ],
         "accuracy": 0.6596,
         "precision": 0.6728,
         "recall": 0.8957,
@@ -34,6 +216,56 @@
             "learning_rate": 0.05,
             "n_estimators": 50
         },
+        "all_explored_runs": [
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "n_estimators": 50
+                },
+                "mean_test_f1_score": 0.7734,
+                "std_test_f1_score": 0.0001
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7732,
+                "std_test_f1_score": 0.0008
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "n_estimators": 50
+                },
+                "mean_test_f1_score": 0.7728,
+                "std_test_f1_score": 0.0007
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7727,
+                "std_test_f1_score": 0.0034
+            },
+            {
+                "parameters": {
+                    "learning_rate": 1.0,
+                    "n_estimators": 50
+                },
+                "mean_test_f1_score": 0.7593,
+                "std_test_f1_score": 0.0051
+            },
+            {
+                "parameters": {
+                    "learning_rate": 1.0,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7597,
+                "std_test_f1_score": 0.0059
+            }
+        ],
         "accuracy": 0.6304,
         "precision": 0.6304,
         "recall": 1.0,
@@ -45,6 +277,80 @@
             "max_depth": 3,
             "n_estimators": 100
         },
+        "all_explored_runs": [
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "max_depth": 3,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7647,
+                "std_test_f1_score": 0.005
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "max_depth": 3,
+                    "n_estimators": 150
+                },
+                "mean_test_f1_score": 0.7632,
+                "std_test_f1_score": 0.0063
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "max_depth": 5,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.76,
+                "std_test_f1_score": 0.0065
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "max_depth": 5,
+                    "n_estimators": 150
+                },
+                "mean_test_f1_score": 0.7589,
+                "std_test_f1_score": 0.0066
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "max_depth": 3,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7613,
+                "std_test_f1_score": 0.0065
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "max_depth": 3,
+                    "n_estimators": 150
+                },
+                "mean_test_f1_score": 0.7614,
+                "std_test_f1_score": 0.0063
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "max_depth": 5,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7572,
+                "std_test_f1_score": 0.0081
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "max_depth": 5,
+                    "n_estimators": 150
+                },
+                "mean_test_f1_score": 0.7542,
+                "std_test_f1_score": 0.0092
+            }
+        ],
         "accuracy": 0.667,
         "precision": 0.6911,
         "recall": 0.853,
@@ -56,6 +362,80 @@
             "max_depth": 3,
             "n_estimators": 100
         },
+        "all_explored_runs": [
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "max_depth": 3,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.765,
+                "std_test_f1_score": 0.0058
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "max_depth": 3,
+                    "n_estimators": 150
+                },
+                "mean_test_f1_score": 0.7629,
+                "std_test_f1_score": 0.0066
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "max_depth": 5,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7623,
+                "std_test_f1_score": 0.0062
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.05,
+                    "max_depth": 5,
+                    "n_estimators": 150
+                },
+                "mean_test_f1_score": 0.76,
+                "std_test_f1_score": 0.0057
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "max_depth": 3,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7626,
+                "std_test_f1_score": 0.008
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "max_depth": 3,
+                    "n_estimators": 150
+                },
+                "mean_test_f1_score": 0.7614,
+                "std_test_f1_score": 0.0068
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "max_depth": 5,
+                    "n_estimators": 100
+                },
+                "mean_test_f1_score": 0.7579,
+                "std_test_f1_score": 0.0057
+            },
+            {
+                "parameters": {
+                    "learning_rate": 0.1,
+                    "max_depth": 5,
+                    "n_estimators": 150
+                },
+                "mean_test_f1_score": 0.7551,
+                "std_test_f1_score": 0.0074
+            }
+        ],
         "accuracy": 0.6642,
         "precision": 0.689,
         "recall": 0.8518,
