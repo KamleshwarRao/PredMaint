@@ -11,6 +11,9 @@ permissions:
 jobs:
   register-and-prep:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: predictive_maintenance
     steps:
       - uses: actions/checkout@v4
       - name: Set up Python
@@ -27,11 +30,14 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: processed-data
-          path: artifacts/
+          path: predictive_maintenance/artifacts/
 
   train-and-commit:
     needs: register-and-prep
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: predictive_maintenance
     steps:
       - uses: actions/checkout@v4
       - name: Set up Python
@@ -44,7 +50,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: processed-data
-          path: artifacts/
+          path: predictive_maintenance/artifacts/
       - name: Train & Tune Models
         run: python src/train.py
       - name: Commit Best Model to Main
