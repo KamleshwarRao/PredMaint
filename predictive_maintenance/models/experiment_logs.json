@@ -1,0 +1,64 @@
+{
+    "DecisionTree": {
+        "best_params": {
+            "max_depth": 5,
+            "min_samples_split": 2
+        },
+        "accuracy": 0.6598,
+        "precision": 0.6895,
+        "recall": 0.8376,
+        "f1_score": 0.7564
+    },
+    "Bagging": {
+        "best_params": {
+            "max_samples": 0.8,
+            "n_estimators": 100
+        },
+        "accuracy": 0.6542,
+        "precision": 0.698,
+        "recall": 0.7958,
+        "f1_score": 0.7437
+    },
+    "RandomForest": {
+        "best_params": {
+            "max_depth": 5,
+            "n_estimators": 100
+        },
+        "accuracy": 0.6596,
+        "precision": 0.6728,
+        "recall": 0.8957,
+        "f1_score": 0.7684
+    },
+    "AdaBoost": {
+        "best_params": {
+            "learning_rate": 0.05,
+            "n_estimators": 50
+        },
+        "accuracy": 0.6304,
+        "precision": 0.6304,
+        "recall": 1.0,
+        "f1_score": 0.7733
+    },
+    "GradientBoosting": {
+        "best_params": {
+            "learning_rate": 0.05,
+            "max_depth": 3,
+            "n_estimators": 100
+        },
+        "accuracy": 0.667,
+        "precision": 0.6911,
+        "recall": 0.853,
+        "f1_score": 0.7636
+    },
+    "XGBoost": {
+        "best_params": {
+            "learning_rate": 0.05,
+            "max_depth": 3,
+            "n_estimators": 100
+        },
+        "accuracy": 0.6642,
+        "precision": 0.689,
+        "recall": 0.8518,
+        "f1_score": 0.7618
+    }
+}
