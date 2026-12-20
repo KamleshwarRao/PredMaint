@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r predictive_maintenance/requirements.txt
       - name: Register and Validate Data
         run: python src/register_data.py
       - name: Prepare Train/Test Splits
